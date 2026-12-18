@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tone",
+    "description": "Install once and every reply adopts the configured tone (default: soft and natural). No command needed. Change the `tone` config word to anything (gentle, snarky, terse, formal…) and the next reply follows; disable the plugin to restore the default voice. Baseline: stay faithful to facts, keep numbers/times/amounts, no AI boilerplate, restrained length, results only. Speaking style only — capabilities and tool behavior are untouched."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "dsh-tone-mode",
+  "version": "0.1.0",
+  "description": "语气插件 / Tone for DeepSeek Harness — install once and every reply adopts the configured tone (柔和自然 by default). No command needed; change the tone word in plugin config, disable to restore the default voice. Facts, code and tool behavior are untouched.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "tone", "style"],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "test/*.mjs"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "scripts": {
+    "test": "node --test test/tone.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
